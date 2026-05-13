@@ -23,5 +23,10 @@ public abstract class Produk {
         System.out.println("Stok: " + stok);
     }
 
+    public double hitungTotalHarga(int jmlhBeli) {
+        return jmlhBeli * harga;
+    }
 
+    public abstract double hitungHargaAkhir(int jmlhBeli);
 }
+
