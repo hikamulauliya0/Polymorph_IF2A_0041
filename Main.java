@@ -8,5 +8,10 @@ public class Main {
         kasir.tampilKindentitas();
         kasir.prosesBelanja(p1, 3);
 
+         System.out.println();
+        System.out.println();
+        p2.tampilInfo();
+        kasir.tampilKindentitas();
+        kasir.prosesBelanja(p2, 11);
     }
 }
