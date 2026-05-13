@@ -12,4 +12,8 @@ public abstract class Produk {
     public void setStok(int jmlBeli) {
         stok = stok - jmlBeli;
     }
+    public int getStok() {
+        return stok;
+    }
+
 }
